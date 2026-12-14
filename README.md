@@ -7,3 +7,5 @@ Standalone Android chessboard and position analyzer. Supports legal move entry, 
 Pushes to `main` trigger the GitHub Actions workflow. The debug APK is uploaded as the `ChessLab-debug-apk` workflow artifact.
 
 Build workflow uses the runner-provided Android SDK command-line tools.
+
+The Android CI pipeline now installs only supported SDK packages.
